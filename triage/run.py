@@ -51,6 +51,7 @@ def write_markdown(records, path, brief):
         lines.append(f"## {TITLES[key]} ({len(group)})\n")
         for r in group:
             lines.append(f"**{r.id}** · {r.subject} · {r.received[11:16]}")
+            lines.append("")
             lines.append(f"- what it is: `{r.intent}`" + (f", ticket {r.ticket_id} ({r.ticket_status})" if r.ticket_id else ""))
             lines.append(f"- why: {r.reason}")
             if r.team and r.team != "none":

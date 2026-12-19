@@ -15,6 +15,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
 ## Can go out without a person (7)
 
 **m01** · Where is my technician? · 08:02
+
 - what it is: `status`, ticket SR-40112 (scheduled)
 - why: SR-40112 is scheduled in their export, so the answer is a fact from their own system.
 - draft:
@@ -27,6 +28,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m05** · Status of my service request · 09:05
+
 - what it is: `status`, ticket SR-40087 (scheduled)
 - why: SR-40087 is scheduled in their export, so the answer is a fact from their own system.
 - draft:
@@ -39,6 +41,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m09** · When will my service happen · 10:18
+
 - what it is: `status`, ticket SR-40155 (scheduled)
 - why: SR-40155 is scheduled in their export, so the answer is a fact from their own system.
 - draft:
@@ -51,6 +54,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m12** · Service request status · 11:14
+
 - what it is: `status`, ticket SR-40099 (scheduled)
 - why: SR-40099 is scheduled in their export, so the answer is a fact from their own system.
 - draft:
@@ -63,6 +67,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m17** · Technician visit · 13:10
+
 - what it is: `status`, ticket SR-40144 (scheduled)
 - why: SR-40144 is scheduled in their export, so the answer is a fact from their own system.
 - draft:
@@ -75,6 +80,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m19** · Status · 14:02
+
 - what it is: `status`, ticket SR-40118 (scheduled)
 - why: SR-40118 is scheduled in their export, so the answer is a fact from their own system.
 - draft:
@@ -87,6 +93,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m24** · service request · 16:40
+
 - what it is: `status`, ticket SR-40133 (scheduled)
 - why: SR-40133 is scheduled in their export, so the answer is a fact from their own system.
 - draft:
@@ -102,6 +109,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
 ## Drafted, needs a person to approve (6)
 
 **m04** · technician kab aayega · 08:47
+
 - what it is: `status`, ticket SR-40130 (unassigned)
 - why: SR-40130 is unassigned, so there is no date to confirm. A person should add the next step.
 - goes to: scheduling
@@ -115,6 +123,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m07** · Re: Where is my technician? · 09:41
+
 - what it is: `status`, ticket SR-40112 (scheduled)
 - why: Second message about SR-40112 today. Send a person-checked reply.
 - goes to: support
@@ -128,6 +137,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m10** · Status · 10:33
+
 - what it is: `status`, ticket SR-40102 (awaiting_part)
 - why: SR-40102 is awaiting_part, so there is no date to confirm. A person should add the next step.
 - goes to: scheduling
@@ -141,6 +151,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m14** · Status update needed · 12:05
+
 - what it is: `status`, ticket SR-4011 (None)
 - why: Ticket number typed is short; it could be SR-40112, SR-40118. Confirm before replying.
 - goes to: support
@@ -154,6 +165,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m22** · Status please · 15:30
+
 - what it is: `status`, ticket SR-40099 (scheduled)
 - why: Second message about SR-40099 today. Send a person-checked reply.
 - goes to: support
@@ -167,6 +179,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m23** · Geyser installation · 16:12
+
 - what it is: `booking_request`
 - why: New installation request. Their booking process and pricing are not in the data, so a person answers.
 - goes to: bookings
@@ -183,18 +196,22 @@ One row per email from the day they sent. A draft is only shown where the tool w
 ## Escalate to a team, do not auto-reply (9)
 
 **m02** · Refund · 08:15
+
 - what it is: `refund`
 - why: Refund question, and what they sent has no order or refund record. Nothing true can be said without it.
 - goes to: refunds
 **m03** · washing machine leaking AGAIN · 08:31
+
 - what it is: `complaint`, ticket SR-39877 (closed)
 - why: Complaint, not a status question. An apology or a promise is a decision, so it goes to a person.
 - goes to: service quality
 **m08** · Warranty claim documents · 10:02
+
 - what it is: `warranty_documents`, ticket SR-40141 (awaiting_documents)
 - why: Contains an Aadhaar number. Needs the warranty documents process and a human eye.
 - goes to: warranty documents
 **m11** · Burning smell from the microwave · 10:59
+
 - what it is: `safety`
 - why: Customer reports burning smell and the unit is off. Needs a person now; never an auto-reply.
 - goes to: service desk, urgent
@@ -208,6 +225,7 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m13** · Cancel my service request · 11:40
+
 - what it is: `cancellation`, ticket SR-40126 (scheduled)
 - why: Asks for a ticket to be cancelled. That is a change in the field-service system, not a reply.
 - goes to: scheduling
@@ -221,18 +239,22 @@ One row per email from the day they sent. A draft is only shown where the tool w
   > Kelvin Home Appliances support
 
 **m15** · Re: Re: Where is my technician? · 12:22
+
 - what it is: `complaint`, ticket SR-40112 (scheduled)
 - why: Complaint, not a status question. An apology or a promise is a decision, so it goes to a person.
 - goes to: service quality
 **m18** · Refund status KH-77960 · 13:36
+
 - what it is: `refund`
 - why: Refund question, and what they sent has no order or refund record. Nothing true can be said without it.
 - goes to: refunds
 **m20** · Wrong technician behaviour · 14:25
+
 - what it is: `complaint`, ticket SR-40093 (closed)
 - why: Complaint, not a status question. An apology or a promise is a decision, so it goes to a person.
 - goes to: service quality
 **m21** · Service date? · 15:01
+
 - what it is: `status`, ticket SR-40160 (None)
 - why: SR-40160 is not in the ticket export they sent. Check the live system before replying.
 - goes to: data gap
@@ -240,10 +262,12 @@ One row per email from the day they sent. A draft is only shown where the tool w
 ## Not a customer, route elsewhere (2)
 
 **m06** · Invoice 2291 – payment reminder · 09:20
+
 - what it is: `supplier_invoice`
 - why: Supplier chasing an invoice. Belongs with accounts payable, not support.
 - goes to: accounts payable
 **m16** · Partnership · 12:48
+
 - what it is: `vendor_pitch`
 - why: A sales pitch, not a customer. Nothing to reply to from support.
 - goes to: sales / archive
