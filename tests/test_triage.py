@@ -111,11 +111,12 @@ class TestRiskyMessagesNeverSendThemselves(unittest.TestCase):
 
 
 class TestUnknownInput(unittest.TestCase):
-    def _one(self, subject, body):
+    def _one(self, subject, body, real_tickets=False):
+        export = json.loads(DATA.read_text())["open_tickets_export"] if real_tickets else {"tickets": []}
         raw = {
             "client_brief": {"from": "test"},
             "inbox": [{"id": "x1", "received": "2026-12-11T08:00:00+05:30", "subject": subject, "body": body}],
-            "open_tickets_export": {"tickets": []},
+            "open_tickets_export": export,
         }
         path = Path("/tmp/_triage_case.json")
         path.write_text(json.dumps(raw), encoding="utf-8")
@@ -124,6 +125,12 @@ class TestUnknownInput(unittest.TestCase):
     def test_a_ticket_number_the_client_never_sent_gets_no_answer(self):
         r = self._one("Status", "SR-99999 status please")
         self.assertEqual(r.decision, "escalate")
+        self.assertIsNone(r.draft)
+
+    def test_a_message_naming_two_tickets_is_not_answered_from_one(self):
+        r = self._one("Status", "SR-40087 and SR-40093 - when are the visits?", real_tickets=True)
+        self.assertEqual(r.decision, "needs_approval")
+        self.assertEqual(r.reason_code, "multiple_tickets")
         self.assertIsNone(r.draft)
 
     def test_empty_message_goes_to_a_person(self):
