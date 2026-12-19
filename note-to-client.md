@@ -1,4 +1,4 @@
-**To:** Head of Customer Operations, Kelvin Home Appliances
+**To:** Head of Customer Operations, Kelvin Home Appliances  
 **Subject:** Your support inbox: what I built from Thursday's data, and one thing I'd change about the ask
 
 You asked for AI that replies to every email in your support inbox, live by Monday. I built the first version against the day of mail and the ticket export you sent. Here is what it does, and where I think the ask needs changing.
