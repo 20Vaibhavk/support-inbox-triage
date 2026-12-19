@@ -51,6 +51,8 @@ def decide(intent: str, flags: list, ticket, ids: list, partials: list, idx: int
             return Decision(ESCALATE, "ticket_not_in_export", f"{ids[0]} is not in the ticket export they sent. Check the live system before replying.", "data gap", "high")
         if ticket is None:
             return Decision(APPROVE, "no_ticket", "No ticket number in the message, so there is nothing to look up. Ask for one.", "support", "normal", "ask_ticket")
+        if len(ids) > 1:
+            return Decision(APPROVE, "multiple_tickets", f"Message names {len(ids)} tickets ({', '.join(ids)}). A reply built from one would silently skip the others, so a person answers all of them.", "support", "normal")
         if ticket.status in NO_DATE_STATUSES:
             return Decision(APPROVE, "no_date_to_give", f"{ticket.ticket} is {ticket.status}, so there is no date to confirm. A person should add the next step.", "scheduling", "normal", "status")
         if idx >= 3:
