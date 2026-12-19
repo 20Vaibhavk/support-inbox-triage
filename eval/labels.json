@@ -1,0 +1,29 @@
+{
+  "_note": "Decisions I expected for all 24 messages, written by hand from the inbox and the ticket export before the rules were coded. Used as a regression check, not as proof of accuracy.",
+  "expected": {
+    "m01": ["auto_send", "answered_from_ticket"],
+    "m02": ["escalate", "no_refund_data"],
+    "m03": ["escalate", "complaint"],
+    "m04": ["needs_approval", "no_date_to_give"],
+    "m05": ["auto_send", "answered_from_ticket"],
+    "m06": ["route_elsewhere", "not_a_customer"],
+    "m07": ["needs_approval", "repeat_contact"],
+    "m08": ["escalate", "pii"],
+    "m09": ["auto_send", "answered_from_ticket"],
+    "m10": ["needs_approval", "no_date_to_give"],
+    "m11": ["escalate", "safety"],
+    "m12": ["auto_send", "answered_from_ticket"],
+    "m13": ["escalate", "needs_action"],
+    "m14": ["needs_approval", "ambiguous_ticket"],
+    "m15": ["escalate", "complaint"],
+    "m16": ["route_elsewhere", "not_a_customer"],
+    "m17": ["auto_send", "answered_from_ticket"],
+    "m18": ["escalate", "no_refund_data"],
+    "m19": ["auto_send", "answered_from_ticket"],
+    "m20": ["escalate", "complaint"],
+    "m21": ["escalate", "ticket_not_in_export"],
+    "m22": ["needs_approval", "repeat_contact"],
+    "m23": ["needs_approval", "no_booking_process"],
+    "m24": ["auto_send", "answered_from_ticket"]
+  }
+}
