@@ -71,6 +71,10 @@ draft approved on Monday has to still be true when it goes out.
 - **It is rules, not a model.** It will miss phrasing nobody wrote a rule for.
   That is why anything unrecognised goes to a person and never auto-sends.
 - **The classifier is unproven on new mail.** See below.
+- **Its complaint and safety detection is a fixed word list.** A complaint
+  worded outside that list ("the technician did not show up") can still
+  auto-send if it has a ticket number and a status word. A message naming
+  several tickets is held for a person, but the wording gap is not fixed.
 
 ## Tests
 
@@ -78,10 +82,11 @@ draft approved on Monday has to still be true when it goes out.
 python3 -m unittest discover -s tests -v
 ```
 
-12 tests. The ones I care about: no draft may cite a ticket, date or time that
+13 tests. The ones I care about: no draft may cite a ticket, date or time that
 is not in the client's data (and a deliberately wrong date must fail); no
 Aadhaar or phone number may reach the output; safety, complaint and refund
 messages may never auto-send; a ticket missing from the export gets no draft.
+A message naming two tickets is never answered from just one.
 
 ## Eval
 
@@ -126,3 +131,7 @@ signed in, so this was written in plain Python by an AI assistant working with
 me, and every decision above is checked by the tests and the eval rather than by
 trust. Saying so is the only honest version, and it is the first thing I would
 fix about how I did this.
+
+After the first version, I had an AI assistant review the repo. It found the gap
+above and a bug where a message naming two tickets was answered from only the
+first. I fixed the second one and added a test. The first is still open.
