@@ -126,12 +126,12 @@ budget for.
 
 ## How this was built
 
-The brief asks for Codex. I did not use it: I could not get a Codex session
-signed in, so this was written in plain Python by an AI assistant working with
-me, and every decision above is checked by the tests and the eval rather than by
-trust. Saying so is the only honest version, and it is the first thing I would
-fix about how I did this.
+The brief asks for Codex. The first version was not built in it: I could not get
+a Codex session signed in at the start, so it was written in plain Python by an
+AI assistant working with me, and every decision above is checked by the tests
+and the eval rather than by trust. Once Codex was installed and signed in, I ran
+it over the repo for the review below.
 
-After the first version, I had an AI assistant review the repo. It found the gap
-above and a bug where a message naming two tickets was answered from only the
-first. I fixed the second one and added a test. The first is still open.
+After the first version I ran Codex over the repo. It found the gap above and a
+bug where a message naming two tickets was answered from only the first. I fixed
+the second one and added a test. The first is still open.
